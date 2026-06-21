@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom glassy container and scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+::-webkit-scrollbar-thumb {
+  background: #333333;
+  border-radius: 0px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #e5ff00;
+}
+
+/* Base style resets */
+html {
+  scroll-behavior: smooth;
+}
+
+html, body {
+  background-color: #1a1a1a;
+  color: #9ca3af;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Glow effects */
+.glow-primary {
+  text-shadow: 0 0 15px rgba(229, 255, 0, 0.4);
+}
+
+.glow-box {
+  box-shadow: 0 0 30px rgba(229, 255, 0, 0.1);
+}
+
+/* Custom fine markers for lofi simulation */
+.marker-highlighter {
+  background: linear-gradient(120deg, rgba(229, 255, 0, 0.3) 0%, rgba(229, 255, 0, 0.3) 100%);
+}
+
+/* Bento-specific enhancements */
+.bento-glass {
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  box-shadow: rgba(0, 0, 0, 0.8) 0px 20px 60px 0px;
+}
+
+.bento-glow-border:hover {
+  border-color: #E5FF00;
+  box-shadow: 0 0 30px rgba(229, 255, 0, 0.08);
+}

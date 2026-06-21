@@ -1,0 +1,6 @@
+{
+  "name": "AI Automation Agency",
+  "description": "High-performance component landing page for an AI Automation & Expert agency, featuring an interactive qualification Telegram bot simulator with automated B2B solution generation powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
